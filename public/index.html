@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEO & Ad Suggestions Tool</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>SEO & Ad Suggestions</h1>
+        <p>Analyze any public URL and get AI-powered recommendations.</p>
+      </header>
+
+      <main class="app-main">
+        <section class="card">
+          <label for="url-input" class="label">Page URL</label>
+          <input
+            id="url-input"
+            type="url"
+            placeholder="https://example.com/page"
+            class="input"
+          />
+          <p class="hint">We fetch the page locally, then send only the extracted content to Gemini.</p>
+
+          <div class="button-row">
+            <button id="seo-btn" class="btn primary">1. Get SEO suggestions</button>
+            <button id="ads-btn" class="btn secondary">2. Generate ad ideas</button>
+          </div>
+
+          <div id="status" class="status"></div>
+        </section>
+
+        <section class="card output-card">
+          <h2 class="section-title">Insights</h2>
+
+          <div id="meta" class="meta-block"></div>
+
+          <div id="gauges" class="gauges hidden">
+            <div class="gauge">
+              <div class="gauge-header">
+                <span>Current score</span>
+                <span id="gauge-current-label" class="gauge-label"></span>
+              </div>
+              <div class="gauge-bar">
+                <div id="gauge-current-fill" class="gauge-fill"></div>
+              </div>
+              <div id="gauge-current-desc" class="gauge-desc"></div>
+            </div>
+
+            <div class="gauge">
+              <div class="gauge-header">
+                <span>Projected score</span>
+                <span id="gauge-projected-label" class="gauge-label"></span>
+              </div>
+              <div class="gauge-bar">
+                <div id="gauge-projected-fill" class="gauge-fill"></div>
+              </div>
+              <div id="gauge-projected-desc" class="gauge-desc"></div>
+            </div>
+          </div>
+
+          <div id="keywords" class="keywords hidden"></div>
+
+          <div id="suggestions" class="suggestions"></div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Powered by Vibe Sales</span>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+

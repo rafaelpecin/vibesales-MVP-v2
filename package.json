@@ -1,0 +1,30 @@
+{
+  "name": "url-seo-ads-gemini-tool",
+  "version": "1.0.0",
+  "description": "Simple frontend + backend tool to scan a webpage URL and generate SEO and ad copy suggestions using the Gemini API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "seo",
+    "ads",
+    "gemini",
+    "google-generative-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.11.0",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0",
+    "franc": "^6.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
